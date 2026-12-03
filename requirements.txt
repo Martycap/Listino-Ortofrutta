@@ -3,7 +3,6 @@ rapidocr
 onnxruntime
 llama-cpp-python
 huggingface-hub
-python-dotenv
 fastapi
 uvicorn
 python-multipart
