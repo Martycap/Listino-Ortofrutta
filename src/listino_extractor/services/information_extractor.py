@@ -2,7 +2,7 @@ import json
 
 from ..config import LLM_MAX_TOKENS
 from ..models.model_manager import load_model
-from ..prompt_builder import PromptBuilder
+from ..processing.prompt_builder import PromptBuilder
 from ..processing.markdown_splitter import MarkdownSplitter
 
 
