@@ -5,7 +5,7 @@ from functools import lru_cache
 from huggingface_hub import snapshot_download
 from pathlib import Path
 
-from .config import (
+from ..config import (
     LLM_REPO_ID,
     LLM_QUANTIZATION,
     LLM_CONTEXT_SIZE,

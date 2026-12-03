@@ -5,10 +5,10 @@ from threading import Lock
 
 from fastapi import FastAPI
 
-from ..docling_manager import download_docling_models
-from ..document_parser import DocumentParser
-from ..document_cache import DocumentCache
-from ..information_extractor import InformationExtractor
+from ..models.docling_manager import download_docling_models
+from ..services.document_parser import DocumentParser
+from ..storage.document_cache import DocumentCache
+from ..services.information_extractor import InformationExtractor
 
 from .extraction_controller import router
 

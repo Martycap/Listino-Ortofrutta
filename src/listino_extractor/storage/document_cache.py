@@ -1,8 +1,8 @@
 import hashlib
 from pathlib import Path
 
-from .config import CACHE_DIR
-from .document_parser import DocumentParser
+from ..config import CACHE_DIR
+from ..services.document_parser import DocumentParser
 
 
 class DocumentCache:

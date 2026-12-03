@@ -1,7 +1,7 @@
 import logging
 import subprocess
 
-from .config import DOCLING_ARTIFACTS_PATH
+from ..config import DOCLING_ARTIFACTS_PATH
 
 
 logger = logging.getLogger(__name__)

@@ -1,4 +1,4 @@
-from .config import PROMPTS_DIR
+from ..config import PROMPTS_DIR
 
 
 class PromptBuilder:

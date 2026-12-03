@@ -11,7 +11,7 @@ from docling.document_converter import (
     PdfFormatOption,
 )
 
-from .config import DOCLING_ARTIFACTS_PATH
+from ..config import DOCLING_ARTIFACTS_PATH
 
 
 class DocumentParser:
