@@ -1,0 +1,7 @@
+{document}
+
+Quali sono il prezzo minimo e il prezzo massimo
+del prodotto "{product}"?
+
+Restituisci esclusivamente un oggetto JSON con le chiavi {fields}.
+Mantieni il formato originale dei valori.
